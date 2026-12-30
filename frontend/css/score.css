@@ -1,0 +1,135 @@
+#pdfProofEntry{margin:16px 0;display:flex;align-items:center;flex-wrap:wrap;gap:10px;color:#bfd1e7}
+#pdfAnalysis #pdfProof{background:#95ebd6;color:#11253a;font-weight:700}
+#proofDesk{
+  --line:#30445c;--muted:#acbfd5;--accent:#91ebd7;
+  padding:0;width:97vw;height:95dvh;max-width:1800px;max-height:none;
+  border:1px solid #455874;border-radius:16px;background:#101b2b;color:#edf4fc;
+  font:14px/1.5 system-ui,sans-serif;color-scheme:dark
+}
+#proofDesk::backdrop{background:#030914e6}
+#proofDesk[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+#proofDesk [hidden]{display:none!important}
+#proofDesk[aria-busy] button,#proofDesk[aria-busy] input,#proofDesk[aria-busy] select{pointer-events:none;opacity:.6}
+#proofDesk header,#proofDesk footer,.pfToolbar,.pfLine,#pfLegend{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#proofDesk header,#proofDesk footer{height:auto;overflow:visible;padding:12px 18px;justify-content:space-between;background:#121f32}
+#proofDesk header{border-bottom:1px solid var(--line)}
+#proofDesk footer{border-top:1px solid var(--line);color:var(--muted)}
+#proofDesk .pfTitle{display:grid;flex:1;min-width:130px}
+#pfTitle{font-size:18px}
+#pfName{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pfSaved,#pfStatus{color:var(--accent)}
+#proofDesk .pfBad,#pfDelete,#pfConfirm{color:#ffbaab}
+#proofDesk .pfAccent{background:var(--accent);color:#0d2c35;font-weight:700;border-color:transparent}
+#proofDesk button,#proofDesk select,#proofDesk input:not([type=checkbox]){
+  height:auto;min-height:34px;padding:6px 10px;border:1px solid #405672;border-radius:7px;font:inherit;min-width:0
+}
+#proofDesk button{font-size:13px}
+#proofDesk button:disabled{opacity:.45;cursor:default}
+#proofDesk button:enabled:hover{border-color:var(--accent);filter:brightness(1.12)}
+#proofDesk select,#proofDesk input:not([type=checkbox]){color:#edf4fc;background:#0b1524}
+#proofDesk input:not([type=checkbox]){cursor:text}
+#proofDesk small{color:var(--muted);font-size:12px}
+#proofDesk input[type=checkbox]{height:16px;width:16px;margin:0 4px 2px 0}
+#proofDesk label{white-space:normal}
+.pfLayout{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,29vw,410px);min-height:0}
+.pfLeft{min-width:0;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.pfToolbar{justify-content:space-between;padding:10px 14px}
+#pfViewport{position:relative;overflow:auto;background:#26364a;overscroll-behavior:contain;scrollbar-color:#627798 #202e40}
+#pfPaper{position:relative;background:white;margin:auto;line-height:0;isolation:isolate}
+#pfImage{width:100%;display:block;pointer-events:none;user-select:none}
+#pfOverlay{position:absolute;inset:0}
+#pfPaper.pfAdding,#pfPaper.pfAdding *{cursor:crosshair!important}
+#pfEmpty{display:grid;justify-items:center;gap:8px;align-content:center;height:100%;padding:20px;text-align:center}
+#pfEmpty p{color:#bfd1e7;margin:4px 0 12px}
+#proofDesk [data-kind=match]{--ink:#45db9b}
+#proofDesk [data-kind=missing]{--ink:#ff4b68}
+#proofDesk [data-kind=duplicate]{--ink:#ff9239}
+#proofDesk [data-kind=review]{--ink:#f5d132}
+#proofDesk [data-kind=edited]{--ink:#4c9fff}
+#proofDesk [data-kind=plain]{--ink:#f5f7fd}
+#proofDesk [data-kind=removed]{--ink:#98a4ad}
+#proofDesk #pfOverlay .pfDot{
+ position:absolute;transform:translate(-50%,-50%);padding:0;min-width:4px;min-height:4px;
+ border-radius:50%;border:1px solid var(--ink);background:color-mix(in srgb,var(--ink) 50%,transparent);
+ box-shadow:0 0 0 .45px #122c4d88
+}
+#proofDesk #pfOverlay .pfDot[data-kind=match]{background:#12c48355;border-color:#00a470}
+#proofDesk #pfOverlay .pfDot[data-kind=removed]{opacity:.55}
+#proofDesk #pfOverlay .pfDot[aria-current],#proofDesk #pfOverlay .pfDot:hover{
+ z-index:3;outline:2px solid #0761ed;outline-offset:4px;box-shadow:0 0 0 5px #fff9,0 0 0 8px #13233c5c
+}
+#pfLegend{gap:7px 14px;padding:10px 14px;font-size:12px;color:#cbd7e6}
+#pfLegend span::before,#pfBadge::before{content:"";display:inline-block;vertical-align:1px;width:9px;height:9px;margin-right:5px;border-radius:50%;background:var(--ink)}
+#proofDesk aside{border-left:1px solid var(--line);min-height:0;min-width:0;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.pfNavigate{padding:12px 15px;background:#1b2b41;border-bottom:1px solid var(--line)}
+.pfNavigate .pfLine{flex-wrap:nowrap}
+#pfFilter{flex:1}
+#pfList{width:100%;margin-top:8px}
+#pfSide{overflow:auto;padding:15px;overscroll-behavior:contain;scrollbar-color:#445b74 #101b2b}
+#pfPosition{font-size:16px;margin-right:auto}
+#pfBadge{font-size:12px}
+#pfEvidence{margin:12px 0;color:#c5d6e8;font-size:13px}
+#pfEvidence>div{display:grid;grid-template-columns:62px 1fr;margin:4px 0}
+#pfEvidence button{margin:3px 4px 3px 0}
+#proofDesk #pfUseXML{color:#92ead7;border-color:#356c6c;background:#183339}
+#pfBarJump{max-width:110px}
+#pfForm{display:grid;gap:9px}
+.pfGrid{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px}
+.pfGrid label{display:grid;gap:3px;color:var(--muted);font-size:12px;min-width:0}
+#proofDesk .pfGrid :is(select,input){width:100%;font-size:14px}
+#proofDesk .pfAudio{margin:14px 0 8px;padding-top:14px;border-top:1px solid var(--line);gap:6px}
+#proofDesk .pfAudio input{width:62px}
+#proofDesk details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+#proofDesk summary{cursor:pointer;color:#cddff5;font-size:13px}
+#pfHistory,#pfProblems{max-height:220px;overflow:auto;display:grid;gap:6px;margin:8px 0}
+#pfHistory div{font-size:12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+#proofDesk #pfProblems button{white-space:normal;text-align:left}
+@media(max-width:850px){
+ #proofDesk{width:100vw;height:100dvh;border-radius:0}
+ #proofDesk header,#proofDesk footer,.pfToolbar,#pfLegend{padding:7px 10px}
+ #proofDesk .pfLine{gap:5px}
+ #proofDesk button,#proofDesk select{padding:5px 7px;font-size:12px}
+ .pfLayout{grid-template-columns:minmax(0,1fr) 290px}
+}
+@media(max-width:670px){
+ #proofDesk[open]{overflow:auto;display:block}
+ .pfLayout{display:block}
+ .pfLeft{height:57dvh}
+ #proofDesk aside{display:block}
+ #pfSide{overflow:visible}
+ #proofDesk footer{position:sticky;bottom:0;z-index:5}
+}
+
+#pdfAnalysis #pdfVerify{background:#1b3a50;color:#a8f6e6;border-color:#498887}
+.pfLeft:has(#pfAudit:not([hidden])){grid-template-rows:auto minmax(0,1fr) auto minmax(180px,42%)}
+#pfAudit{background:#132339;border-top:1px solid #375270;padding:10px 14px;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:7px}
+#pfAuditContent{display:flex;flex-direction:column;min-height:140px;flex:1;gap:6px}
+#pfProgress{color:var(--accent);margin-right:auto}
+#pfAudit #pfMemo{flex:1;min-width:96px}
+#pfAudit .pfLine{gap:5px}
+#proofDesk #pfAudit :is(button,select,input:not([type=checkbox])){min-height:27px;padding:4px 7px;font-size:12px}
+#pfAudit button{background:#223c56;color:#e4f3ff}
+#pfAudit button.pfAccent{background:var(--accent);color:#102637}
+#pfAudit #pfReasons{font-size:12px;color:#ffda99;max-height:44px;overflow:auto}
+#pfRows{flex:1;min-height:78px;overflow:auto;background:#0c1828;border-radius:7px}
+#pfRows table{border-collapse:collapse;width:100%;font:12px/1.45 system-ui;text-align:left;font-variant-numeric:tabular-nums}
+#pfRows :is(th,td){padding:5px 7px;border-bottom:1px solid var(--line);min-width:94px}
+#pfRows th{position:sticky;top:0;background:#243a52;color:#ccdff2;z-index:1}
+#pfRows tr:has(:checked){background:#17403d}
+#pfRows td:first-child{white-space:nowrap}
+@media(max-width:1000px){
+  #pfAuditContent{flex:none;height:220px}
+  .pfLeft:has(#pfAudit:not([hidden])){height:95dvh;grid-template-rows:auto minmax(0,1fr) auto minmax(200px,50%)}
+}
+@media(min-width:671px) and (max-width:1000px){
+  .pfLeft:has(#pfAudit:not([hidden])){height:auto}
+}
+
+#mxCheckDesk{background:#112036;color:#e3f1ff;width:min(660px,90vw);max-height:85dvh;border:1px solid #425f77;border-radius:12px;padding:22px;font:14px/1.6 system-ui}
+#mxCheckDesk::backdrop{background:#050e1ace}
+#mxCheckDesk header{display:flex;justify-content:space-between;align-items:center}
+#mxCheckDesk button{height:auto;background:#233e58;color:#d8f6ff;padding:7px;border:1px solid #47657f;border-radius:6px}
+#mxCheckDesk li{margin:4px 0}
+#mxCheckDesk ol{max-height:40vh;overflow:auto}
+#mxCheckSummary,#mxPanel #mxFinalCheck{color:#91ebd7}
+#mxPanel #mxFinalCheck[hidden]{display:none}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+logs/
+tmp/
+data/analyses/
+dist/

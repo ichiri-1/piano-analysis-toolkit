@@ -1,0 +1,61 @@
+#pdfAnalysis {
+  width:min(760px,94vw);
+  max-height:90dvh;
+  box-sizing:border-box;
+  border:1px solid #394e66;
+  border-radius:16px;
+  padding:22px;
+  background:#101b2b;
+  color:#f1f6ff;
+  font:14px/1.6 system-ui,sans-serif;
+  color-scheme:dark;
+}
+#pdfCompare {margin:16px 0;padding:16px;background:#18283c;border-radius:12px}
+#pdfCompare .pdfToolbar {justify-content:flex-start;margin-top:10px}
+#pdfCompare details>div:not(.pdfToolbar) {max-height:290px;overflow:auto}
+#pdfCompare table {width:100%;font-size:13px;text-align:left;border-collapse:collapse;margin:10px 0}
+#pdfCompare td,#pdfCompare th {padding:6px;border-bottom:1px solid #405268}
+#pdfCompare th {position:sticky;top:0;background:#20344e}
+#pdfCompare select {color:inherit;background:#101b2b;border:1px solid #60809e;border-radius:6px;padding:6px;min-width:160px;flex:1}
+#pdfCompare button {background:#234260;color:#fff}
+#pdfCompare button:hover {background:#31587a}
+#pdfAnalysis #pdfAutoLabel,#pdfAnalysis #pdfChoices label {color:#d2e6fb;margin:10px 0}
+#pdfAnalysis input[type=checkbox] {width:16px;height:16px;accent-color:#94ebd5;vertical-align:middle}
+#pdfAnalysis [hidden] {display:none!important}
+#pdfChoices {border-top:1px solid #304157;padding:10px 0}
+#pdfAnalysis::backdrop {background:#030912c9}
+#pdfAnalysis header,.pdfToolbar {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#pdfAnalysis h2,#pdfAnalysis h3 {margin:0;overflow-wrap:anywhere}
+#pdfAnalysis h2 {font-size:21px}
+#pdfAnalysis small,#pdfAnalysis p,#pdfAnalysis dt {color:#afc1d6}
+.pdfToolbar {margin-top:20px}
+#pdfHistory {flex:1;height:auto;min-height:40px;min-width:140px;max-width:100%;text-overflow:ellipsis}
+#pdfAnalysis button,#pdfHistory {border:1px solid #3c526e;border-radius:8px;padding:8px 12px;font:inherit}
+#pdfChoose,#pdfDraft {background:#94ebd5;color:#0a2223;font-weight:700!important}
+#pdfDraft {margin-top:12px}
+#pdfAnalysis button:disabled {opacity:.45;cursor:default}
+#pdfAnalysis dl {display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+#pdfAnalysis dl div {background:#1b2b41;border-radius:9px;padding:10px}
+#pdfAnalysis dt {font-size:12px}
+#pdfAnalysis dd {font-size:21px;font-weight:600;margin:0;font-variant-numeric:tabular-nums}
+#pdfAnalysis details {padding:10px 0;border-top:1px solid #304157}
+#pdfAnalysis summary,#pdfAnalysis label {cursor:pointer}
+#pdfAnalysis label {display:block;color:#ffdc94}
+#pdfAnalysis ol {max-height:175px;overflow:auto;padding-left:32px}
+#pdfAnalysis a {color:#90e2cf;display:inline-block;margin:4px 16px 0 0}
+#pdfAnalysis .pdfWarning,#pdfAnalysis #pdfMessage {color:#ffdc94}
+#pdfMessage:empty {display:none}
+@media(max-width:720px) {
+  #pdfAnalysis dl {grid-template-columns:repeat(3,1fr)}
+  #pdfAnalysis {padding:14px}
+  #pdfHistory {flex-basis:100%}
+}
+
+#pdfExpression>div>div {display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-top:1px solid #293e56}
+#pdfExpression>div details {flex:1;min-width:130px;border:0;color:#94ebd5}
+#pdfExpression>div details div {max-height:160px;overflow:auto}
+#pdfExpression label {color:#d2e6fb;margin:4px 0}
+#pdfExpression .markForm {display:flex;gap:8px;flex-wrap:wrap;align-items:end}
+#pdfExpression .markForm input,#pdfExpression select {background:#17283d;color:#fff;border:1px solid #46607c;border-radius:6px;padding:6px}
+#pdfExpression .markForm input {width:65px}
+#pdfExpression .markForm button {background:#94ebd5;color:#0a2223}

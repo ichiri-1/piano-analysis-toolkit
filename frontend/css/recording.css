@@ -1,0 +1,24 @@
+#review{width:min(1040px,97vw);max-height:94dvh;color:#ecf3ff;background:#0f1928;border:1px solid #354a63;border-radius:15px;padding:17px 20px;font:14px Arial,"Yu Gothic UI",sans-serif;font-variant-numeric:tabular-nums}
+ #review header,#review .tools{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+ #review header{justify-content:space-between;font-size:17px}
+ #review .tools{margin:12px 0}
+ #review p,#review small{color:#adbed2;line-height:1.6;font-size:12px;margin:6px 0}
+ #review button,#review select{min-height:30px;font-size:13px}
+ #review #listen{background:#91ead3;color:#0d302c;font-weight:bold;min-width:86px}
+ #review #scope{width:100%;height:clamp(155px,30vh,325px);display:block;margin:0}
+ #review #scrub{width:100%;margin:4px 0}
+ #review #summary{display:flex;gap:6px;flex-wrap:wrap}
+ #summary div{flex:1;background:#1b293c;padding:9px 12px;color:#a9bfd8;white-space:nowrap;border-radius:7px;font-size:12px}
+ #summary strong{display:block;font-size:18px;color:white;margin-top:5px}
+ #review #rows{max-height:24vh;overflow:auto}
+ #review table{width:100%;font-size:13px;border-collapse:collapse;text-align:right}
+ #review th,#review td{padding:7px 10px;border-bottom:1px solid #27384a}
+ #review th{position:sticky;top:0;background:#1a293e;color:#cad9ef}
+ #review tr:hover{background:#24364d;cursor:pointer}
+ #review #delay{width:68px}
+ #review #midiOut{margin-left:auto}
+ #transport #recBtn{font-size:12px;padding:0 7px}
+ #recBtn:before{content:"";width:8px;height:8px;border-radius:50%;background:#ff889a}
+ #transport #recBtn.live{background:#522936;color:#ffe4e8;border-color:#de7388}
+ #review #takeMeta{color:#a3bcd7;font-size:13px}
+ @media(max-width:1080px){#transport{flex-wrap:wrap;height:auto;justify-content:center}}

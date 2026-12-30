@@ -1,0 +1,18 @@
+#reviewDesk{color:#e0e9f4;background:#101925;border:1px solid #405165;border-radius:14px;padding:0;width:min(875px,95vw);max-width:97vw;max-height:92dvh;font:14px/1.65 system-ui;overflow:auto}
+#reviewDesk::backdrop{background:#030a13b8}
+#reviewDesk header{background:#162334;display:flex;align-items:center;justify-content:space-between;padding:13px 21px;position:sticky;top:0;z-index:2}
+#reviewDesk article{padding:15px 21px 21px;display:grid;gap:14px}
+#reviewDesk section{border:1px solid #304156;background:#152130;padding:13px 16px;border-radius:9px;min-width:0;overflow-wrap:anywhere}
+#reviewDesk small,#reviewDesk p{font-size:13px;color:#b8c9da;display:block;margin:5px 0}
+#reviewDesk b{font-size:15px;color:#f3f7ff}
+#reviewDesk a{color:#93d6fe;margin-right:14px;display:inline-block}
+#reviewDesk input{max-width:100%;accent-color:#67deca}
+#reviewDesk .act{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:7px 0}
+#reviewDesk button{font:inherit;background:#223349;border:1px solid #42546a;color:#ebf1f8;padding:6px 12px;min-height:32px;height:auto}
+#reviewDesk .go,#reviewDesk button.on{background:#82e4cf;color:#08222b;font-weight:650}
+#reviewDesk button:disabled{opacity:.48}
+#reviewDesk summary{cursor:pointer}#reviewDesk pre{white-space:pre-wrap;font:13px/1.5 monospace;max-height:162px;overflow:auto;margin:4px 0}
+#reviewDesk #rxStatus{color:#ffda97;white-space:pre-wrap}
+#reviewDesk label{cursor:pointer}#reviewDesk .prop{margin:8px 0;background:#0f1926}
+#reviewDesk .weak{color:#ffd28d}
+#reviewDesk #rxDecision{position:sticky;bottom:0;background:#152130;padding:9px;border-top:1px solid #42546a}
